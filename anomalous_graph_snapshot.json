@@ -1,0 +1,135 @@
+{
+    "metadata": {
+        "incident": "payment-delay-2000ms",
+        "timestamp": 1779012437,
+        "framework": "MicroGBPM"
+    },
+    "nodes": [
+        {
+            "id": "frontend",
+            "features": {
+                "cpu_usage_rate": 0.010598779336699256,
+                "memory_bytes": 11800576.0
+            }
+        },
+        {
+            "id": "checkoutservice",
+            "features": {
+                "cpu_usage_rate": 0.0005728593226315187,
+                "memory_bytes": 8482816.0
+            }
+        },
+        {
+            "id": "paymentservice",
+            "features": {
+                "cpu_usage_rate": 0.000382864733099505,
+                "memory_bytes": 24080384.0
+            }
+        },
+        {
+            "id": "cartservice",
+            "features": {
+                "cpu_usage_rate": 0.004330526479832602,
+                "memory_bytes": 54505472.0
+            }
+        },
+        {
+            "id": "currencyservice",
+            "features": {
+                "cpu_usage_rate": 0.005150188333333335,
+                "memory_bytes": 34164736.0
+            }
+        },
+        {
+            "id": "emailservice",
+            "features": {
+                "cpu_usage_rate": 0.002157120293438528,
+                "memory_bytes": 38522880.0
+            }
+        },
+        {
+            "id": "productcatalogservice",
+            "features": {
+                "cpu_usage_rate": 0.004936219864140937,
+                "memory_bytes": 9191424.0
+            }
+        },
+        {
+            "id": "recommendationservice",
+            "features": {
+                "cpu_usage_rate": 0.00480323917347407,
+                "memory_bytes": 34119680.0
+            }
+        },
+        {
+            "id": "shippingservice",
+            "features": {
+                "cpu_usage_rate": 0.0006307333621982102,
+                "memory_bytes": 8716288.0
+            }
+        },
+        {
+            "id": "adservice",
+            "features": {
+                "cpu_usage_rate": 0.004136624581050461,
+                "memory_bytes": 92950528.0
+            }
+        }
+    ],
+    "edges": [
+        {
+            "source": "frontend",
+            "target": "checkoutservice",
+            "weight": 1.0,
+            "is_anomalous_path": false
+        },
+        {
+            "source": "frontend",
+            "target": "productcatalogservice",
+            "weight": 1.0,
+            "is_anomalous_path": false
+        },
+        {
+            "source": "frontend",
+            "target": "recommendationservice",
+            "weight": 1.0,
+            "is_anomalous_path": false
+        },
+        {
+            "source": "frontend",
+            "target": "cartservice",
+            "weight": 1.0,
+            "is_anomalous_path": false
+        },
+        {
+            "source": "checkoutservice",
+            "target": "paymentservice",
+            "weight": 1.0,
+            "is_anomalous_path": true
+        },
+        {
+            "source": "checkoutservice",
+            "target": "cartservice",
+            "weight": 1.0,
+            "is_anomalous_path": false
+        },
+        {
+            "source": "checkoutservice",
+            "target": "emailservice",
+            "weight": 1.0,
+            "is_anomalous_path": false
+        },
+        {
+            "source": "checkoutservice",
+            "target": "shippingservice",
+            "weight": 1.0,
+            "is_anomalous_path": false
+        },
+        {
+            "source": "checkoutservice",
+            "target": "currencyservice",
+            "weight": 1.0,
+            "is_anomalous_path": false
+        }
+    ]
+}

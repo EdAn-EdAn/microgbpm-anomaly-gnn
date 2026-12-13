@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.pkl
+*.tar.gz
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db

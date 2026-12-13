@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 420" width="1160" height="420">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#18181B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="420" fill="#FBF7EE" rx="12"/>
+  <rect x="10" y="10" width="1140" height="400" fill="none" stroke="#18181B" stroke-width="2.5" rx="10"/>
+
+  <text x="580" y="48" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#18181B">MicroGBPM 4-Stage Root Cause Localization Pipeline</text>
+  <text x="580" y="72" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="14" fill="#52525B">From Prometheus / Jaeger Telemetry to Ranked Root-Cause Suspects</text>
+
+  <!-- Stage 1 -->
+  <g transform="translate(36, 110)">
+    <rect x="5" y="5" width="236" height="230" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="236" height="230" rx="10" fill="#FEF3C7" stroke="#18181B" stroke-width="2.5"/>
+    <rect x="14" y="14" width="76" height="24" rx="4" fill="#18181B"/>
+    <text x="52" y="30" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#FBF7EE">STAGE 1</text>
+    <text x="16" y="64" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#18181B">Telemetry Ingestion</text>
+    <text x="16" y="92" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">• Chaos Mesh fault injection</text>
+    <text x="16" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">• Prometheus CPU / Mem</text>
+    <text x="16" y="136" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">• Jaeger call-graph spans</text>
+    <rect x="16" y="162" width="204" height="50" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+    <text x="118" y="184" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#92400E">graph_extractor_interface.py</text>
+    <text x="118" y="202" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#52525B">Boutique (N=10) / DSB (N=31)</text>
+  </g>
+
+  <line x1="276" y1="225" x2="314" y2="225" stroke="#18181B" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(320, 110)">
+    <rect x="5" y="5" width="236" height="230" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="236" height="230" rx="10" fill="#DBEAFE" stroke="#18181B" stroke-width="2.5"/>
+    <rect x="14" y="14" width="76" height="24" rx="4" fill="#18181B"/>
+    <text x="52" y="30" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#FBF7EE">STAGE 2</text>
+    <text x="16" y="64" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#18181B">Topological Features</text>
+    <text x="16" y="92" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#1E3A8A">Strategy A (F = 3):</text>
+    <text x="16" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">1. Total Latency (L_i)</text>
+    <text x="16" y="136" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">2. Self-Time (L_i - Σ L_child)</text>
+    <text x="16" y="158" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">3. Self-Time Ratio (R_self)</text>
+    <rect x="16" y="176" width="204" height="36" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+    <text x="118" y="199" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">Z-Score Normalization</text>
+  </g>
+
+  <line x1="560" y1="225" x2="598" y2="225" stroke="#18181B" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(604, 110)">
+    <rect x="5" y="5" width="236" height="230" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="236" height="230" rx="10" fill="#D1FAE5" stroke="#18181B" stroke-width="2.5"/>
+    <rect x="14" y="14" width="76" height="24" rx="4" fill="#18181B"/>
+    <text x="52" y="30" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#FBF7EE">STAGE 3</text>
+    <text x="16" y="64" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#18181B">2-Layer GAT Scorer</text>
+    <text x="16" y="92" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#065F46">Strategy B (2-Hop):</text>
+    <text x="16" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">• Layer 1: 1-hop neighbors</text>
+    <text x="16" y="136" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">• Layer 2: 2-hop cascades</text>
+    <text x="16" y="158" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">• Dynamic attention α_ij</text>
+    <rect x="16" y="176" width="204" height="36" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+    <text x="118" y="199" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#065F46">gnn_interface.py</text>
+  </g>
+
+  <line x1="844" y1="225" x2="882" y2="225" stroke="#18181B" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(888, 110)">
+    <rect x="5" y="5" width="236" height="230" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="236" height="230" rx="10" fill="#FEE2E2" stroke="#18181B" stroke-width="2.5"/>
+    <rect x="14" y="14" width="76" height="24" rx="4" fill="#18181B"/>
+    <text x="52" y="30" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#FBF7EE">STAGE 4</text>
+    <text x="16" y="64" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#18181B">Softmax Suspect List</text>
+    <text x="16" y="92" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#991B1B">Ranked Root Causes:</text>
+    <text x="16" y="116" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#DC2626">#1 paymentservice</text>
+    <text x="16" y="138" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">#2 checkoutservice</text>
+    <text x="16" y="160" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#3F3F46">#3 frontend</text>
+    <rect x="16" y="176" width="204" height="36" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+    <text x="118" y="199" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#991B1B">Hit@1 / Hit@3 / MRR</text>
+  </g>
+
+  <text x="580" y="382" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#3F3F46">Edge Calibration (γ, β) corrects Circuit Breaker &amp; Rate Limiter telemetry distortions before GAT message passing.</text>
+</svg>

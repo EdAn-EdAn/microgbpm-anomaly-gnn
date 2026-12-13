@@ -1,0 +1,110 @@
+{
+  "multiseed": {
+    "1-Layer GAT (Raw Latency, F=1)": {
+      "h1_mean": 51.43,
+      "h1_std": 4.98,
+      "h3_mean": 60.06,
+      "h3_std": 3.95,
+      "mrr_mean": 0.589,
+      "mrr_std": 0.043
+    },
+    "2-Layer GCN (Topological, F=3)": {
+      "h1_mean": 65.19,
+      "h1_std": 0.46,
+      "h3_mean": 77.91,
+      "h3_std": 0.35,
+      "mrr_mean": 0.736,
+      "mrr_std": 0.002
+    },
+    "2-Layer GAT / MicroGBPM (Topological, F=3)": {
+      "h1_mean": 68.58,
+      "h1_std": 2.85,
+      "h3_mean": 80.1,
+      "h3_std": 0.45,
+      "mrr_mean": 0.761,
+      "mrr_std": 0.015
+    }
+  },
+  "gamma_sensitivity": [
+    {
+      "gamma": 0.0,
+      "hit1": 70.0,
+      "hit3": 80.48,
+      "mrr": 0.7699
+    },
+    {
+      "gamma": 0.5,
+      "hit1": 69.63,
+      "hit3": 80.11,
+      "mrr": 0.7671
+    },
+    {
+      "gamma": 1.0,
+      "hit1": 69.65,
+      "hit3": 80.42,
+      "mrr": 0.7678
+    },
+    {
+      "gamma": 1.5,
+      "hit1": 69.1,
+      "hit3": 80.58,
+      "mrr": 0.7647
+    },
+    {
+      "gamma": 2.0,
+      "hit1": 69.76,
+      "hit3": 80.42,
+      "mrr": 0.7683
+    },
+    {
+      "gamma": 3.0,
+      "hit1": 66.98,
+      "hit3": 80.15,
+      "mrr": 0.7529
+    }
+  ],
+  "beta_sensitivity": [
+    {
+      "beta": 0.0,
+      "hit1": 70.0,
+      "hit3": 80.48,
+      "mrr": 0.7699
+    },
+    {
+      "beta": 0.2,
+      "hit1": 69.85,
+      "hit3": 80.56,
+      "mrr": 0.7694
+    },
+    {
+      "beta": 0.4,
+      "hit1": 69.6,
+      "hit3": 80.47,
+      "mrr": 0.7674
+    },
+    {
+      "beta": 0.6,
+      "hit1": 69.87,
+      "hit3": 80.34,
+      "mrr": 0.769
+    },
+    {
+      "beta": 0.8,
+      "hit1": 69.82,
+      "hit3": 80.61,
+      "mrr": 0.7695
+    },
+    {
+      "beta": 1.0,
+      "hit1": 69.58,
+      "hit3": 80.65,
+      "mrr": 0.7675
+    }
+  ],
+  "boutique_benchmark": {
+    "hit1": 60.0,
+    "hit3": 80.0,
+    "mrr": 0.7173015873015873,
+    "conf": 61.945009258730956
+  }
+}

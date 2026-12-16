@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  https://github.com/user-attachments/assets/7d5e565a-cf1e-4279-8ea7-f28fb19b0292
+  <a href="explainer_demo.mp4"><img src="https://github.com/user-attachments/assets/7d5e565a-cf1e-4279-8ea7-f28fb19b0292" width="85%" alt="MicroGBPM 4:3 Ligne-Claire Explainer Video Preview" /></a>
 </p>
 
 <p align="center">

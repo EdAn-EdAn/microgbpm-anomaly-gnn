@@ -12,9 +12,7 @@
   <strong>2-Layer Graph Attention Network (GAT) with topological Self-Time features to isolate cascading microservice faults.</strong>
 </p>
 
-<p align="center">
-  <a href="explainer_demo.mp4"><img src="https://github.com/user-attachments/assets/7d5e565a-cf1e-4279-8ea7-f28fb19b0292" width="85%" alt="MicroGBPM 4:3 Ligne-Claire Explainer Video Preview" /></a>
-</p>
+https://github.com/user-attachments/assets/7d5e565a-cf1e-4279-8ea7-f28fb19b0292
 
 <p align="center">
   <em>Click the preview above to watch the full 4:3 (1280×960) architecture explainer video (<code>explainer_demo.mp4</code>).</em>
